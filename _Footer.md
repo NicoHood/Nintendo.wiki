@@ -1,1 +1,1 @@
-Copyright (c) 2014-2015 NicoHood
+Copyright (c) 2014-2015 [NicoHood](http://nicohood.de)
