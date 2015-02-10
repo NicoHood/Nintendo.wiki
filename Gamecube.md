@@ -44,7 +44,7 @@ Checkout the examples on how to access and initialize the controller.
 There is also an example for the [HID Project](https://github.com/NicoHood/HID)
 to create a simple Gamecube to USB adapter like this:
 
-![HID](pictures/Gamecube/GameControllerHID.png)
+![HID](pictures/Gamecube/GamecubeControllerHID.png)
 
 Be aware that every reading turns off interrupts. A logic bit pulse is 4uS long.
 ```
@@ -155,11 +155,7 @@ Logical pulses are 3uS+1uS (0) or 1uS+3uS (1) in 8bit packs + one stop bit.
 The Arduino sends the controller a command and the controller responds to that.
 This all happens on the same data line bidirectional.
 
-#####Controller init (0x00)
-![init](pictures/Gamecube/init.png)
-
-#####Controller read (0x40, 0x03, 0x00 | rumble)
-![rumble](pictures/Gamecube/report.png)
+![pulse](pictures/Gamecube/pulse.png)
 
 I started with [Brownans version](https://github.com/brownan/Gamecube-N64-Controller)
 and improved it over the time. Now the library is written in assembler
@@ -169,6 +165,12 @@ While developing I used a [logic analyser](https://www.saleae.com/logic/) which 
 I also had to look at the assembly output of the previous C code.
 You have to look at the [AVR Instruction Set](http://www.atmel.com/Images/doc0856.pdf)
 to count the cycles and understand what each command does.
+
+#####Controller init (0x00)
+![init](pictures/Gamecube/init.png)
+
+#####Controller read (0x40, 0x03, 0x00 | rumble)
+![rumble](pictures/Gamecube/report.png)
 
 How to manually [get assembler output](http://rcarduino.blogspot.de/2012/09/how-to-view-arduino-assembly.html)
 you may use this command. Or you can also use the provided .bat file.
