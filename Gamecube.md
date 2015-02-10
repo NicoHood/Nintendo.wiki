@@ -70,6 +70,19 @@ If you don't pass the rumble boot it, it will by default not rumble.
 Returns true if reading was successful, otherwise false.
 If it fails, it still might have updated some bytes of the report.
 
+#####dpad directions
+```cpp
+#define NINTENDO_GAMECUBE_DPAD_CENTERED 0
+#define NINTENDO_GAMECUBE_DPAD_UP (1 << 3)
+#define NINTENDO_GAMECUBE_DPAD_UP_RIGHT (NINTENDO_GAMECUBE_DPAD_UP | NINTENDO_GAMECUBE_DPAD_RIGHT)
+#define NINTENDO_GAMECUBE_DPAD_RIGHT (1 << 1)
+#define NINTENDO_GAMECUBE_DPAD_DOWN_RIGHT (NINTENDO_GAMECUBE_DPAD_DOWN | NINTENDO_GAMECUBE_DPAD_RIGHT)
+#define NINTENDO_GAMECUBE_DPAD_DOWN (1 << 2)
+#define NINTENDO_GAMECUBE_DPAD_DOWN_LEFT (NINTENDO_GAMECUBE_DPAD_DOWN | NINTENDO_GAMECUBE_DPAD_LEFT)
+#define NINTENDO_GAMECUBE_DPAD_LEFT (1 << 0)
+#define NINTENDO_GAMECUBE_DPAD_UP_LEFT (NINTENDO_GAMECUBE_DPAD_UP | NINTENDO_GAMECUBE_DPAD_LEFT)
+```
+
 #####Gamecube_Data_t
 ```cpp
 typedef union{
@@ -79,8 +92,11 @@ typedef union{
 	uint32_t whole32[];
 
 	struct{
-		uint8_t buttons1;
-		uint8_t buttons2;
+		uint8_t buttons0;
+		union{
+			uint8_t buttons1;
+			uint8_t dpad : 4;
+		};
 	};
 
 	struct {
