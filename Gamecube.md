@@ -183,6 +183,7 @@ You have to edit the Arduino IDE path in the .bat file and start the .bat as adm
 ###Known Bugs
 Ports next to the input can crosstalk maybe. This should be 0.2uS or so, not really important.
 But this is a general hardware bug of the AVR uCs. Just want to note that.
+This happens if you do not pull up/down the other pin.
 
 ![crosstalk](pictures/Gamecube/crosstalk.png)
 
