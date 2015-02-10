@@ -1,5 +1,4 @@
 ###Features
-
 * IDE 1.6 compatible
 * 16MHz compatible (8/20 possible soon)
 * Host mode
@@ -9,7 +8,6 @@
 * Device mode (todo)
 
 ### Hardware
-
 The Gamecube controller uses 3.3V logic (bidirectional), 3.3V power, 5V rumble power.
 **Make sure to use a logic level converter (it's 1€) to not burn your controller.**
 This _is needed_ compared to [Brownans version](https://github.com/brownan/Gamecube-N64-Controller),
@@ -41,13 +39,12 @@ Set up your breadboard like this with a logic level converter.
 
 ![Breadboard](pictures/Gamecube/Gamecube_bb.png)
 
-
 ### Software
 Checkout the examples on how to access and initialize the controller.
 There is also an example for the [HID Project](https://github.com/NicoHood/HID)
 to create a simple Gamecube to USB adapter like this:
 
-![cable](pictures/Gamecube/GameControllerHID.png)
+![HID](pictures/Gamecube/GameControllerHID.png)
 
 Be aware that every reading turns off interrupts. A logic bit pulse is 4uS long.
 ```
@@ -153,17 +150,16 @@ typedef union{
 ```
 
 ###Development
-
 Here I just refer to other documentations, its explained pretty good.
 Logical pulses are 3uS+1uS (0) or 1uS+3uS (1) in 8bit packs + one stop bit.
 The Arduino sends the controller a command and the controller responds to that.
 This all happens on the same data line bidirectional.
 
 #####Controller init (0x00)
-![cable](pictures/Gamecube/init.png)
+![init](pictures/Gamecube/init.png)
 
 #####Controller read (0x40, 0x03, 0x00 | rumble)
-![cable](pictures/Gamecube/report.png)
+![rumble](pictures/Gamecube/report.png)
 
 I started with [Brownans version](https://github.com/brownan/Gamecube-N64-Controller)
 and improved it over the time. Now the library is written in assembler
@@ -186,7 +182,7 @@ You have to edit the Arduino IDE path in the .bat file and start the .bat as adm
 Ports next to the input can crosstalk maybe. This should be 0.2uS or so, not really important.
 But this is a general hardware bug of the AVR uCs. Just want to note that.
 
-![cable](pictures/Gamecube/crosstalk.png)
+![crosstalk](pictures/Gamecube/crosstalk.png)
 
 ###Links
 * [brownan's N64 to Gamecube Controller Adapter](https://github.com/brownan/Gamecube-N64-Controller)
