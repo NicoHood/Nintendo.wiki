@@ -42,7 +42,9 @@ Set up your breadboard like this with a logic level converter.
 ### Software
 Checkout the examples on how to access and initialize the controller.
 There is also an example for the [HID Project](https://github.com/NicoHood/HID)
-to create a simple Gamecube to USB adapter like this:
+to create a simple Gamecube to USB adapter like this.
+Make sure to select the correct USB-Core and if Windows does not recognizes
+the controller [have a look here](https://github.com/NicoHood/HID/wiki/Troubleshoot-FAQ#switching-the-hid-core):
 
 ![HID](pictures/Gamecube/GamecubeControllerHID.png)
 
