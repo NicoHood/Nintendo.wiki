@@ -35,16 +35,19 @@ You better get an extension cable and cut it half. I used a Lioncast cable and t
 Cut the extension cable and solder some jumper wires to connect them to a breadboard.
 Make sure they don't connect with each other like in the picture. You can use shrink tube around each wire.
 
-![cable](development/Gamecube/extensioncable.jpg)
+![cable](pictures/Gamecube/extensioncable.jpg)
 
 Set up your breadboard like this with a logic level converter.
 
-![Breadboard](Gamecube/Gamecube_bb.png)
+![Breadboard](pictures/Gamecube/Gamecube_bb.png)
 
 
 ### Software
-
 Checkout the examples on how to access and initialize the controller.
+There is also an example for the [HID Project](https://github.com/NicoHood/HID)
+to create a simple Gamecube to USB adapter like this:
+
+![cable](pictures/Gamecube/GameControllerHID.png)
 
 Be aware that every reading turns off interrupts. A logic bit pulse is 4uS long.
 ```
@@ -156,6 +159,12 @@ Logical pulses are 3uS+1uS (0) or 1uS+3uS (1) in 8bit packs + one stop bit.
 The Arduino sends the controller a command and the controller responds to that.
 This all happens on the same data line bidirectional.
 
+#####Controller init (0x00)
+![cable](pictures/Gamecube/init.png)
+
+#####Controller read (0x40, 0x03, 0x00 | rumble)
+![cable](pictures/Gamecube/report.png)
+
 I started with [Brownans version](https://github.com/brownan/Gamecube-N64-Controller)
 and improved it over the time. Now the library is written in assembler
 to ensure the most accurate timings and compiler independence.
@@ -176,6 +185,8 @@ You have to edit the Arduino IDE path in the .bat file and start the .bat as adm
 ###Known Bugs
 Ports next to the input can crosstalk maybe. This should be 0.2uS or so, not really important.
 But this is a general hardware bug of the AVR uCs. Just want to note that.
+
+![cable](pictures/Gamecube/crosstalk.png)
 
 ###Links
 * [brownan's N64 to Gamecube Controller Adapter](https://github.com/brownan/Gamecube-N64-Controller)
