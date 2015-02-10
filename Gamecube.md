@@ -4,7 +4,7 @@
 * Host mode
  * Controller status readable
  * Controller report readable
- * Controller Rumble usable
+ * Controller rumble usable
 * Device mode (todo)
 
 ### Hardware
