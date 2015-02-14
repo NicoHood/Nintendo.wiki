@@ -1,3 +1,5 @@
+![gamecube](pictures/Gamecube/gamecube.jpg)
+
 ###Features
 * IDE 1.6 compatible
 * 16MHz compatible (8/20 possible soon)
