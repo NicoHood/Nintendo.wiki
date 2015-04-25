@@ -38,6 +38,8 @@ Make sure they don't connect with each other like in the picture. You can use sh
 ![cable](pictures/Gamecube/extensioncable.jpg)
 
 Set up your breadboard like this with a logic level converter.
+It is important that you **use a logic level converter** or it might damage you controller.
+Also make sure to **choose a TX line** of the logic converter, otherwise it won't work!
 
 ![Breadboard](pictures/Gamecube/Gamecube_bb.png)
 
