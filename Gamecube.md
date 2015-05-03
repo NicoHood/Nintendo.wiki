@@ -199,7 +199,7 @@ This happens if you do not pull up/down the other pin.
 * [Nintendo Gamecube Controller Pinout](http://www.int03.co.uk/crema/hardware/gamecube/gc-control.htm)
 * [Salae Logic](https://www.saleae.com/logic)
 * [How to get assembler output](http://rcarduino.blogspot.de/2012/09/how-to-view-arduino-assembly.html)
-* [AVR Instruction Set](http://www.atmel.com/Images/doc0856.pdf)
+* [AVR Instruction Set](http://www.atmel.com/images/doc0856.pdf)
 * [Arduino Blink Using GCC Inline Assembly](https://ucexperiment.wordpress.com/2013/05/31/arduino-blink-using-gcc-inline-assembly/)
 * [Inline assembly tutorial (german)](http://rn-wissen.de/wiki/index.php/Inline-Assembler_in_avr-gcc)
 * [Another assembly tutorial](http://www.avr-asm-tutorial.net/avr_en/beginner/REGISTER.html)
