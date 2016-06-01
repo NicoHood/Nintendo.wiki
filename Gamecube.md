@@ -183,7 +183,7 @@ you may use this command. Or you can also use the provided .bat file.
 You have to edit the Arduino IDE path in the .bat file and start the .bat as administrator.
 
 ```
- C:\Users\Nico\Documents\arduino-1.6.0\hardware\tools\avr\bin\avr-objdump -S  C:\Users\Nico\AppData\Local\Temp\build8182289464639461553.tmp\GamecubeController.cpp.elf > C:\Arduino.txt
+avr-objdump -S /tmp/buildf8dd8eac4ada9a26435d6b023098223f.tmp/isrtest.ino.elf > dump.txt
 ```
 
 ###Known Bugs
