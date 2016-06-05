@@ -32,6 +32,8 @@ You better get an extension cable and cut it half. I used a Lioncast cable and t
 7 Black:  Gnd
 ```
 
+![cable](pictures/Gamecube/connections.jpg)
+
 Cut the extension cable and solder some jumper wires to connect them to a breadboard.
 Make sure they don't connect with each other like in the picture. You can use shrink tube around each wire.
 
