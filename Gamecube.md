@@ -21,7 +21,7 @@ The rumble draws about 30mA from what I've measured.
 Currently the library only works for 16MHz, but 20MHz could be possible and 8MHz with some tricks.
 
 You better get an extension cable and cut it half. I used a Lioncast cable and the colors were
-**(can be different to yours!)**:
+**(can be different to yours! On another cable I used brown and white were switched!)**:
 ```
 1 Yellow: 5V
 2 White:  Data
