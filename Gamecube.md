@@ -200,7 +200,7 @@ This happens if you do not pull up/down the other pin.
 * [Yet Another Gamecube Documentation](http://hitmen.c02.at/files/yagcd/yagcd/chap9.html)
 * [Nintendo Gamecube Controller Pinout](http://www.int03.co.uk/crema/hardware/gamecube/gc-control.htm)
 * [Implementation 1](http://svn.navi.cx/misc/trunk/wasabi/devices/unicone/fpga/gamecube/gamecube.v)
-* [Implementation 2](http://git.quintin.ninja/mjones/Dolphin/blob/643f18d28bac1d4bf671a6aca4626490345f214e/Source/Core/Core/Src/HW/SI_DeviceGCController.cpp)
+* [Implementation 2](https://github.com/Aestek/dolphin/blob/master/Source/Core/Core/HW/SI_DeviceGCController.cpp)
 * [Implementation 3](http://svn.navi.cx/misc/trunk/wasabi/devices/gchub/firmware/n64gc_comm.inc)
 * [Salae Logic](https://www.saleae.com/logic)
 * [How to get assembler output](http://rcarduino.blogspot.de/2012/09/how-to-view-arduino-assembly.html)
