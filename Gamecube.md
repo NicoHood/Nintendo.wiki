@@ -203,6 +203,7 @@ This happens if you do not pull up/down the other pin.
 * [Implementation 2 (dolphin)](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/SI_DeviceGCController.cpp)
 * [Implementation 3](http://svn.navi.cx/misc/trunk/wasabi/devices/gchub/firmware/n64gc_comm.inc)
 * [Wheel Implementation (dolphin)](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/SI_DeviceGCSteeringWheel.cpp)
+* [Shinewave project](https://github.com/GGreenwood/Shinewave)
 * [Salae Logic](https://www.saleae.com/logic)
 * [How to get assembler output](http://rcarduino.blogspot.de/2012/09/how-to-view-arduino-assembly.html)
 * [AVR Instruction Set](http://www.atmel.com/images/doc0856.pdf)
