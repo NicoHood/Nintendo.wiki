@@ -43,6 +43,7 @@ Set up your breadboard like this with a logic level converter.
 It is important that you **use a logic level converter** or it might damage you controller.
 Also make sure to **choose a TX line** of the logic converter, otherwise it won't work!
 
+**The data pin configuration on the picture below does not match the example sketches, dont't get confused of that.**
 ![Breadboard](pictures/Gamecube/Gamecube_bb.png)
 
 ### Software
