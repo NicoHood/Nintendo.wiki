@@ -1,6 +1,6 @@
 ![gamecube](pictures/Gamecube/gamecube.jpg)
 
-###Features
+### Features
 * IDE 1.6 compatible
 * 16MHz compatible (8/20 possible soon)
 * Host mode
@@ -61,25 +61,25 @@ Be aware that every reading turns off interrupts. A logic bit pulse is 4uS long.
 4 uS * 8 * (3 + 8) = 352 microseconds to read the data.
 ```
 
-#####bool begin(const uint8_t pin, Gamecube_Status_t &status)
+##### bool begin(const uint8_t pin, Gamecube_Status_t &status)
 Initializes the controller and updates the passed in status report.
 The status report tells you the controller type and the rumble state.
 Normally you don't have to do this, but for a Wavebird Controller it seems to be necessary.
 Returns true if initialization was successful, otherwise false.
 
-#####bool end(const uint8_t pin)
+##### bool end(const uint8_t pin)
 Sends a rumble off signal to the controller and discards any incoming data.
 Mainly does the same as read, but discards the data.
 Returns true if operation was successful, otherwise false.
 
-#####bool read(const uint8_t pin, Gamecube_Data_t &report, const bool rumble = false)
+##### bool read(const uint8_t pin, Gamecube_Data_t &report, const bool rumble = false)
 Reads in the new controller state to the passed in report.
 Rumble will be turned on/off by the passed in bool.
 If you don't pass the rumble boot it, it will by default not rumble.
 Returns true if reading was successful, otherwise false.
 If it fails, it still might have updated some bytes of the report.
 
-#####dpad directions
+##### dpad directions
 ```cpp
 #define NINTENDO_GAMECUBE_DPAD_CENTERED 0
 #define NINTENDO_GAMECUBE_DPAD_UP (1 << 3)
@@ -92,7 +92,7 @@ If it fails, it still might have updated some bytes of the report.
 #define NINTENDO_GAMECUBE_DPAD_UP_LEFT (NINTENDO_GAMECUBE_DPAD_UP | NINTENDO_GAMECUBE_DPAD_LEFT)
 ```
 
-#####Gamecube_Data_t
+##### Gamecube_Data_t
 ```cpp
 typedef union{
 	// 8 bytes of datareport that we get from the controller
@@ -140,7 +140,7 @@ typedef union{
 } Gamecube_Data_t;
 ```
 
-#####Gamecube_Status_t
+##### Gamecube_Status_t
 ```cpp
 typedef union{
 	// 3 bytes of statusreport that we get from the controller
@@ -158,7 +158,7 @@ typedef union{
 } Gamecube_Status_t;
 ```
 
-###Development
+### Development
 Here I just refer to other documentations, its explained pretty good.
 Logical pulses are 3uS+1uS (0) or 1uS+3uS (1) in 8bit packs + one stop bit.
 The Arduino sends the controller a command and the controller responds to that.
@@ -175,10 +175,10 @@ I also had to look at the assembly output of the previous C code.
 You have to look at the [AVR Instruction Set](http://www.atmel.com/Images/doc0856.pdf)
 to count the cycles and understand what each command does.
 
-#####Controller init (0x00)
+##### Controller init (0x00)
 ![init](pictures/Gamecube/init.png)
 
-#####Controller read (0x40, 0x03, 0x00 | rumble)
+##### Controller read (0x40, 0x03, 0x00 | rumble)
 ![rumble](pictures/Gamecube/report.png)
 
 How to manually [get assembler output](http://rcarduino.blogspot.de/2012/09/how-to-view-arduino-assembly.html)
@@ -189,14 +189,14 @@ You have to edit the Arduino IDE path in the .bat file and start the .bat as adm
 avr-objdump -S /tmp/buildf8dd8eac4ada9a26435d6b023098223f.tmp/isrtest.ino.elf > dump.txt
 ```
 
-###Known Bugs
+### Known Bugs
 Ports next to the input can crosstalk maybe. This should be 0.2uS or so, not really important.
 But this is a general hardware bug of the AVR uCs. Just want to note that.
 This happens if you do not pull up/down the other pin.
 
 ![crosstalk](pictures/Gamecube/crosstalk.png)
 
-###Links
+### Links
 * [brownan's N64 to Gamecube Controller Adapter](https://github.com/brownan/Gamecube-N64-Controller)
 * [Yet Another Gamecube Documentation](http://hitmen.c02.at/files/yagcd/yagcd/chap9.html)
 * [Nintendo Gamecube Controller Pinout](http://www.int03.co.uk/crema/hardware/gamecube/gc-control.htm)
