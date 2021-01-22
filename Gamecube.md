@@ -17,7 +17,7 @@ Using the In/Output method will cause weird delay in the sending and the pulse i
 This is needed for more accurate controller timings since the in/out version is 2 cycles off.
 
 A 1k resistor on the 3.3V side is needed to pull up the line. See schematic below.
-The rumble draws about 30mA from what I've measured.
+The rumble draws about [30-40mA](https://github.com/NicoHood/Nintendo/issues/18) from what I've measured.
 Currently the library only works for 16MHz, but 20MHz could be possible and 8MHz with some tricks.
 
 You better get an extension cable and cut it half. I used a Lioncast cable and the colors were
