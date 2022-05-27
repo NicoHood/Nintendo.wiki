@@ -200,6 +200,7 @@ This happens if you do not pull up/down the other pin.
 * [brownan's N64 to Gamecube Controller Adapter](https://github.com/brownan/Gamecube-N64-Controller)
 * [Yet Another Gamecube Documentation](http://hitmen.c02.at/files/yagcd/yagcd/chap9.html)
 * [Nintendo Gamecube Controller Pinout](http://www.int03.co.uk/crema/hardware/gamecube/gc-control.htm)
+* [Gamecube Keyboard Information](https://www.raphnet.net/electronique/gc_n64_usb/index_en.php#8)
 * [Implementation 1](http://svn.navi.cx/misc/trunk/wasabi/devices/unicone/fpga/gamecube/gamecube.v)
 * [Implementation 2 (dolphin)](https://github.com/dolphin-emu/dolphin/blob/master/Source/Core/Core/HW/SI_DeviceGCController.cpp)
 * [Implementation 3](http://svn.navi.cx/misc/trunk/wasabi/devices/gchub/firmware/n64gc_comm.inc)
